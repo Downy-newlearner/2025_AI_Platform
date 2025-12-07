@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# 환경 변수
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 생성된 파일들
+generated_portfolio.html
+generated_portfolio.pdf
+portfolio_screen/index_result.html
+portfolio_screen/portfolio.pdf
+
+# 로그 및 캐시
+*.log
+*.cache
+
+# 이미지 압축 파일
+*.zip
+
+# 임시 파일
+*.tmp
+*.bak
+*~
+
+# macOS
+.AppleDouble
+.LSOverride
